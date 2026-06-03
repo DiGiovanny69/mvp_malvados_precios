@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malvados & Asoc. | Precios óptimos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="assets/logo.png" alt="Logo" width="50">
+            <span>Malvados & Asoc.</span>
+        </div>
+        <nav>
+            <a href="#solucion">Qué ofrecemos</a>
+            <a href="#beneficios">Beneficios</a>
+            <a href="#demo">Consulta gratis</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Fijamos el <span class="accent">precio exacto</span> para que tu negocio gane más</h1>
+        <p>Usamos elasticidad de la demanda. Panaderías, ferreterías, tiendas de ropa.</p>
+        <button id="ctaButton">Quiero mi precio óptimo →</button>
+    </section>
+
+    <section id="solucion" class="que-hacemos">
+        <h2>¿Cómo funciona?</h2>
+        <div class="steps">
+            <div class="step"><span class="number">1</span><h3>Analizamos</h3><p>Tus costos y ventas</p></div>
+            <div class="step"><span class="number">2</span><h3>Calculamos elasticidad</h3><p>Cuánto cambia la demanda</p></div>
+            <div class="step"><span class="number">3</span><h3>Te damos el precio óptimo</h3><p>Para maximizar ganancias</p></div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="beneficios">
+        <h2>Beneficios</h2>
+        <div class="cards">
+            <div class="card"><h3>📈 +30% ganancias</h3><p>En promedio</p></div>
+            <div class="card"><h3>🎯 Sin adivinar</h3><p>Precios basados en datos</p></div>
+            <div class="card"><h3>⚡ Consulta única o membresía</h3><p>Tú eliges</p></div>
+        </div>
+    </section>
+
+    <section id="demo" class="form-section">
+        <h2>Prueba sin costo</h2>
+        <p>Deja tus datos y te analizamos 3 productos gratis.</p>
+        <form id="leadForm">
+            <input type="text" id="name" placeholder="Tu nombre" required>
+            <input type="text" id="negocio" placeholder="Tipo de negocio" required>
+            <input type="email" id="email" placeholder="Tu correo" required>
+            <button type="submit">Solicitar análisis</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Malvados y Asociados</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+:root {
+    --primary: #1A2A3A;
+    --secondary: #D4AF37;
+    --accent: #E67E22;
+    --light: #F8F9FA;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background: var(--light);
+    color: var(--primary);
+    line-height: 1.5;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: white;
+    flex-wrap: wrap;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: bold;
+}
+nav a {
+    margin-left: 1.5rem;
+    text-decoration: none;
+    color: var(--primary);
+}
+.hero {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: white;
+}
+.hero h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.accent {
+    background: var(--secondary);
+    padding: 0 0.3rem;
+    border-radius: 8px;
+}
+button {
+    background: var(--accent);
+    border: none;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 40px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+.que-hacemos, .beneficios, .form-section {
+    padding: 2rem 1rem;
+    text-align: center;
+}
+.steps, .cards {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0;
+}
+.step, .card {
+    background: white;
+    padding: 1rem;
+    border-radius: 20px;
+    width: 200px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.number {
+    background: var(--secondary);
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+.beneficios {
+    background: var(--primary);
+    color: white;
+}
+.beneficios h2 {
+    color: var(--secondary);
+}
+.form-section input {
+    padding: 0.6rem;
+    margin: 0.5rem;
+    border-radius: 30px;
+    border: 1px solid #ccc;
+    width: 220px;
+}
+footer {
+    background: #0F1A24;
+    color: #aaa;
+    text-align: center;
+    padding: 1rem;
+}
+#formMessage {
+    margin-top: 1rem;
+    font-weight: bold;
+}
